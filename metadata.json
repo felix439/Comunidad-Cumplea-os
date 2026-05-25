@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Gestor de Cumpleaños de la Iglesia",
+  "description": "Aplicación para gestionar los cumpleaños de los miembros de la iglesia, enviar bendiciones personalizadas con IA y recibir notificaciones en su día especial.",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
